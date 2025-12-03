@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Libras Mobile",
+    "slug": "digilibras",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "sdkVersion": "48.0.0",
+    "platforms": [
+      "android"
+    ],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "943292b8-54b3-482f-83de-073a7269ce0a"
+      }
+    },
+    "owner": "denques-organization",
+    "android": {
+      "package": "com.denquesorganization.digilibrasm"
+    }
+  }
+}
